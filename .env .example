@@ -1,0 +1,8 @@
+API_ID=
+API_HASH=
+BOT_TOKEN=
+GROQ_API_KEY=
+OWNER_ID=
+OWNER_USERNAME=
+GROQ_MODEL=llama-3.3-70b-versatile
+DB_PATH=yuzuki.db
